@@ -22,3 +22,15 @@ imgui.ini
 /robots/arms/rm75/opencad/
 *.egg-info/
 dist/
+
+# AI 에이전트 파일: 레포에는 AGENTS.md만 올린다
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+GEMINI.md
+.gemini/
+.cursor/
+.cursorrules
+.codex/
+.windsurf/
+.github/copilot-instructions.md
