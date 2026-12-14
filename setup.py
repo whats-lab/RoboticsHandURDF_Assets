@@ -30,7 +30,7 @@ setup(
     maintainer="WHATs LAB",
     maintainer_email="minjun.park@whatslab.co.kr",
     description="Dexterous robot hand URDF models (dex-urdf hands plus hands added by WHATs LAB; see README).",
-    url="https://github.com/whats-lab/dexterous-hand-urdf",
+    url="https://github.com/whats-lab/RoboticsHandURDF_Assets",
     license=(
         "Per-model, see robots/hands/<hand>/LICENSE* and README: "
         "BSD-2-Clause, BSD-3-Clause, MIT, Apache-2.0, GPL-3.0, CC-BY-NC-SA-4.0, "
