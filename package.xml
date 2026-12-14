@@ -13,7 +13,7 @@
   <license>CC-BY-NC-SA-4.0</license>
   <license>LicenseRef-see-LICENSE_STATUS</license>
 
-  <url type="repository">https://github.com/whats-lab/dexterous-hand-urdf</url>
+  <url type="repository">https://github.com/whats-lab/RoboticsHandURDF_Assets</url>
 
   <buildtool_depend>ament_python</buildtool_depend>
 

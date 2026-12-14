@@ -1,4 +1,4 @@
-# dexterous-hand-urdf
+# RoboticsHandURDF_Assets
 
 로봇 손(덱스터러스 핸드) URDF 모음. ROS 2 패키지(`dexhand_description`, ament_python)이자 Python 패키지로, 손별 URDF와 메시를 제공한다. 메시는 `dexhand-fetch`로 필요한 손만 받는다.
 

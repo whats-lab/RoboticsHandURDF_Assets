@@ -1,4 +1,4 @@
-# dexterous-hand-urdf
+# RoboticsHandURDF_Assets
 
 Dexterous robot hand URDF models collected by 주식회사 왓츠랩 (WHATs LAB Corp), based on [dexsuite/dex-urdf](https://github.com/dexsuite/dex-urdf) (MIT).
 
