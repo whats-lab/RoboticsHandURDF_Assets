@@ -2,7 +2,7 @@
 
 Dexterous robot hand URDF models collected by 주식회사 왓츠랩 (WHATs LAB Corp), based on [dexsuite/dex-urdf](https://github.com/dexsuite/dex-urdf) (MIT).
 
-Interactive viewer: https://whats-lab.github.io/whatslab-sdk/
+Interactive viewer: https://whats-lab.github.io/Py_AirGlove_SDK/
 
 | Robot Model | Official Website | URDF Source | License | Preview |
 | :-- | :-- | :-- | :-- | :-- |
@@ -55,6 +55,7 @@ Per-hand changes are listed in each folder's `PATCHES.txt`.
 Meshes are not stored in this repository. Each hand folder has a `meshes.json` that lists the original upstream mesh files (repository, commit, path, sha256, size) referenced by its URDFs. The URDFs alone are enough for kinematics; for visual and collision geometry, download the meshes once into the user cache (`$XDG_CACHE_HOME` or `~/.cache/dexhand_description/<version>/<hand>/`):
 
 ```bash
+pip install git+https://github.com/whats-lab/RoboticsHandURDF_Assets.git
 dexhand-fetch --list
 dexhand-fetch leap_hand tesollo_dg5f_s
 dexhand-fetch --all
