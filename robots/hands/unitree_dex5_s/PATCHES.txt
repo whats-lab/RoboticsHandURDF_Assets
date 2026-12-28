@@ -1,1 +1,1 @@
-Copied from https://github.com/unitreerobotics/unitree_ros @ 157ff95: URDF files renamed to <hand_id>_<side>.urdf, mesh paths rewritten to relative meshes/... (path segments with spaces or ending in .urdf renamed), and only the meshes referenced by the URDFs kept.
+Copied from https://github.com/unitreerobotics/unitree_ros @ be7cab1: dex5s_right.urdf is unitree_dex5_s.urdf and dex5s_left.urdf is unitree_dex5_s_left.urdf, mesh paths rewritten to relative meshes/... (spaces removed from file names), and only the meshes referenced by the URDFs kept.

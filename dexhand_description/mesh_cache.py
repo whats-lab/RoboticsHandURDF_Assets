@@ -14,7 +14,7 @@ from urllib.parse import quote
 
 from dexhand_description import get_share
 
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 MANIFEST = "meshes.json"
 RAW_URL = "https://raw.githubusercontent.com/{repo}/{commit}/{path}"
 WORKERS = 8

@@ -1,7 +1,283 @@
 {
  "repo": "unitreerobotics/unitree_ros",
- "commit": "157ff950351e5f535e03c5d85a16b7d594b3dbcc",
+ "commit": "be7cab11443e37044c0b548a1073b0012f411133",
  "files": [
+  {
+   "path": "meshes/left_imu_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_imu_link.STL",
+   "sha256": "1b6533199a456f14ca2bac7e9d208927180181567ec710e56ae46179f477afb1",
+   "size": 684
+  },
+  {
+   "path": "meshes/left_index-finger-silicone_roll1_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_index-finger-silicone_roll1_link.STL",
+   "sha256": "5dfb62067367c1f53d4cf0cb7ce369ae2b8ef4176ff446575f55daf3453ca2b5",
+   "size": 349784
+  },
+  {
+   "path": "meshes/left_index-finger-silicone_roll2_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_index-finger-silicone_roll2_link.STL",
+   "sha256": "b15ebc76f66b43fe376006962d81ce6b9088299885bb119eb58421f1c17cd017",
+   "size": 381884
+  },
+  {
+   "path": "meshes/left_index-finger-silicone_roll3_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_index-finger-silicone_roll3_link.STL",
+   "sha256": "6c237d96b09ec100467d12e03b0782b1df3edd581ba00ec5f62c3f043552287c",
+   "size": 945884
+  },
+  {
+   "path": "meshes/left_index-finger-silicone_yaw_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_index-finger-silicone _yaw_link.STL",
+   "sha256": "b404918f2894164d67f869fce6d277c9cd895703c44ae82e8c4371ac098f4c2c",
+   "size": 481684
+  },
+  {
+   "path": "meshes/left_index-finger_roll1_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_index-finger_roll1_link.STL",
+   "sha256": "7f725f306f599340e62f36068684a45f4f1616dfbd8ea8391ef95b703ff8e4e6",
+   "size": 539884
+  },
+  {
+   "path": "meshes/left_index-finger_roll2_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_index-finger_roll2_link.STL",
+   "sha256": "1d48537a7fe4085f4aec50774ae4c7a87cd1852538463a728e75e36c6e66678c",
+   "size": 384884
+  },
+  {
+   "path": "meshes/left_index-finger_roll3_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_index-finger_roll3_link.STL",
+   "sha256": "d1340e4e554cc2fb36a22588ff663a9a68d6065af18b48a8ded8b2d8ceef003f",
+   "size": 203684
+  },
+  {
+   "path": "meshes/left_index-finger_yaw_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_index-finger_yaw_link.STL",
+   "sha256": "77be667212b72a07da1bfda844a8887fc4ce57d90e8d2ab5d727db5cbe622b2e",
+   "size": 414384
+  },
+  {
+   "path": "meshes/left_little-finger-silicone_pitch_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_little-finger-silicone_pitch_link.STL",
+   "sha256": "563ac0fe72b6c0f5797292cd744c348074a3b80b638141e6778458204063ef01",
+   "size": 108884
+  },
+  {
+   "path": "meshes/left_little-finger-silicone_roll1_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_little-finger-silicone_roll1_link.STL",
+   "sha256": "d22fa5e4e84f521616cb38d4368ca223471b4745b740ea39b692c96361555e38",
+   "size": 349784
+  },
+  {
+   "path": "meshes/left_little-finger-silicone_roll2_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_little-finger-silicone_roll2_link.STL",
+   "sha256": "d9ed40b73bee3a060d223c4a6e899c4d55032dd73882c3bdad5fdc366d5ad091",
+   "size": 381884
+  },
+  {
+   "path": "meshes/left_little-finger-silicone_roll3_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_little-finger-silicone_roll3_link.STL",
+   "sha256": "372f96b50a6dc1c0d4e8bc5346f8c6594bbadd5cb772c84b357a6d4d61944682",
+   "size": 945884
+  },
+  {
+   "path": "meshes/left_little-finger-silicone_yaw_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_little-finger-silicone _yaw_link.STL",
+   "sha256": "755ac107a599e89637b92b122328815af8a055226caf19ad7e051ceebbfb8575",
+   "size": 481684
+  },
+  {
+   "path": "meshes/left_little-finger_pitch_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_little-finger_pitch_link.STL",
+   "sha256": "78e91f15fca5c971e571cada7d32fce5fcc7f732c28ddd9dac28e9d2e977064c",
+   "size": 273584
+  },
+  {
+   "path": "meshes/left_little-finger_roll1_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_little-finger_roll1_link.STL",
+   "sha256": "eeb2f0cc6dd8349e807e25f606169a5de6758c95abb437914363c4090dcd2ab4",
+   "size": 539884
+  },
+  {
+   "path": "meshes/left_little-finger_roll2_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_little-finger_roll2_link.STL",
+   "sha256": "181ff6121c1d86b7c3e65c8a30632b069da047d51d9722917a5e5eca40a87b6b",
+   "size": 384884
+  },
+  {
+   "path": "meshes/left_little-finger_roll3_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_little-finger_roll3_link.STL",
+   "sha256": "2317e4000b5e9c162713aa9d9d724b954ca9942987f0366d6f73fd2b549df5aa",
+   "size": 203684
+  },
+  {
+   "path": "meshes/left_little-finger_yaw_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_little-finger_yaw_link.STL",
+   "sha256": "7386c2abb34e2df78141a322bd638adf7fb7a7f0bce4a9d4da443d2028abc2b2",
+   "size": 414384
+  },
+  {
+   "path": "meshes/left_middle-finger-silicone_roll1_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_middle-finger-silicone_roll1_link.STL",
+   "sha256": "3c1b98ab33bb4988b305add275e48d44f2e3239d7667753a1a5a8e754e768919",
+   "size": 349784
+  },
+  {
+   "path": "meshes/left_middle-finger-silicone_roll2_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_middle-finger-silicone_roll2_link.STL",
+   "sha256": "3520d4847f70652ce3f32b3bdfebdbe7b3ffda4440d05dfa601f28ebf00d6c25",
+   "size": 381884
+  },
+  {
+   "path": "meshes/left_middle-finger-silicone_roll3_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_middle-finger-silicone_roll3 _link.STL",
+   "sha256": "453469d03f880e4dbfebc36fd56923db8d0c5a1d72b6f7e039b1652d170a1102",
+   "size": 945884
+  },
+  {
+   "path": "meshes/left_middle-finger-silicone_yaw_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_middle-finger-silicone_yaw_link.STL",
+   "sha256": "0965442f2307e4a4c1f5088c4cba70b745adf55f4dd599dc88bbc2499ac70696",
+   "size": 481684
+  },
+  {
+   "path": "meshes/left_middle-finger_roll1_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_middle-finger_roll1_link.STL",
+   "sha256": "b1759ea6432e9c33b7c57cc450dc633658ec2b1bc38899c21e2f17b13daca332",
+   "size": 539884
+  },
+  {
+   "path": "meshes/left_middle-finger_roll2_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_middle-finger_roll2_link.STL",
+   "sha256": "5727d9410d04527e09b438eb827c48f94a27c21e61f3c3107c1d1146894243d1",
+   "size": 384884
+  },
+  {
+   "path": "meshes/left_middle-finger_roll3_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_middle-finger_roll3_link.STL",
+   "sha256": "31ecc18f700265ae51c7bad12e449f7178550327a47a6a884ea135d36736425e",
+   "size": 203684
+  },
+  {
+   "path": "meshes/left_middle-finger_yaw_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_middle-finger_yaw_link.STL",
+   "sha256": "66e219c26d1993fea74a485662304b0e505691657b884778663c795d04710bbc",
+   "size": 414384
+  },
+  {
+   "path": "meshes/left_palm-silicone_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_palm-silicone_link.STL",
+   "sha256": "acfd726186f64004b38dd9b2d278e4b17fa50fea9cc33ac5007adc2ae529f9f0",
+   "size": 238484
+  },
+  {
+   "path": "meshes/left_palm_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_palm_link.STL",
+   "sha256": "8b53b47282a57fd5f5ca4ca73a2568b0ac82ab5aa9baa8393d41172254d6caf1",
+   "size": 759784
+  },
+  {
+   "path": "meshes/left_ring-finger-silicone_roll1_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_ring-finger-silicone_roll1_link.STL",
+   "sha256": "e4f0d080676a41998fd60d89092f0a87e8e79d4187d29f482d0ca78dd376d053",
+   "size": 349784
+  },
+  {
+   "path": "meshes/left_ring-finger-silicone_roll2_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_ring-finger-silicone_roll2_link.STL",
+   "sha256": "b0da791f2d4e5e91b4a608bf19d5c22b14ccf3cd337e06b31c5a87e4af082906",
+   "size": 381884
+  },
+  {
+   "path": "meshes/left_ring-finger-silicone_roll3_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_ring-finger-silicone_roll3_link.STL",
+   "sha256": "443bae7155f90797ee6e1a311368cfba2013402b53ab557e9807a3cdc408df78",
+   "size": 945884
+  },
+  {
+   "path": "meshes/left_ring-finger-silicone_yaw_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_ring-finger-silicone_yaw_link.STL",
+   "sha256": "e75b2f9d4cd502f74f78101c8f6b179c39842183c51b3390930368ca537383bc",
+   "size": 481684
+  },
+  {
+   "path": "meshes/left_ring-finger_roll1_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_ring-finger_roll1_link.STL",
+   "sha256": "7533cb64c3027894edb26994996ef976d3352ea25224df93ab76292c22901a82",
+   "size": 539884
+  },
+  {
+   "path": "meshes/left_ring-finger_roll2_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_ring-finger_roll2_link.STL",
+   "sha256": "868ced53fb32e39624ebe2c7bfcbf9bb9b6fa71bfcd9483a2d0105d69b7088f2",
+   "size": 384884
+  },
+  {
+   "path": "meshes/left_ring-finger_roll3_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_ring-finger_roll3_link.STL",
+   "sha256": "e4562964b26afe7056e7757682d30093d1556614a9d6c9892d47c7a6a4f447b7",
+   "size": 203684
+  },
+  {
+   "path": "meshes/left_ring-finger_yaw_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_ring-finger_yaw_link.STL",
+   "sha256": "42b26ca512f2070acf2b8a346742679948631772dabfffdc1870cc2b52039274",
+   "size": 414384
+  },
+  {
+   "path": "meshes/left_thumb-silicone_yaw1_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_thumb-silicone_yaw1_link.STL",
+   "sha256": "d65518a6ee87d7dda6e40859742c1ecec87bb05ac7e4091cb3b613848330bf82",
+   "size": 389084
+  },
+  {
+   "path": "meshes/left_thumb-silicone_yaw2_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_thumb-silicone_yaw2_link.STL",
+   "sha256": "237f803a650e0956eab67bd8038addd981b1e4b33be46a4959d4d1d39271c90a",
+   "size": 381884
+  },
+  {
+   "path": "meshes/left_thumb-silicone_yaw3_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_thumb-silicone_yaw3_link.STL",
+   "sha256": "68de3867abf717e5facc672a8d7f55e8f1292b8cacc46119dd23441cc3b8f566",
+   "size": 945884
+  },
+  {
+   "path": "meshes/left_thumb_pitch_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_thumb_pitch_link.STL",
+   "sha256": "a2b641946cbbb3cb236e7a0f311e0e2fe4b2450b785658d7455e72f0fa3c7b03",
+   "size": 51484
+  },
+  {
+   "path": "meshes/left_thumb_roll_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_thumb_roll_link.STL",
+   "sha256": "84ce7d05bafcde459f885d4c3aa81b2852c8d6dadafe7d19da3a0171488407fb",
+   "size": 266784
+  },
+  {
+   "path": "meshes/left_thumb_yaw1_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_thumb_yaw1_link.STL",
+   "sha256": "da40fe475d52762df8b216f62bc0a032c571de495cff85eb1888c562f9e50513",
+   "size": 365184
+  },
+  {
+   "path": "meshes/left_thumb_yaw2_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_thumb_yaw2_link.STL",
+   "sha256": "1cc1e0bf067545ab7bc274c4736f92b2a9ebc2b79fb6804a4258ac4d0579f15d",
+   "size": 384884
+  },
+  {
+   "path": "meshes/left_thumb_yaw3_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/left_thumb_yaw3_link.STL",
+   "sha256": "058f19063062b8d11de255b1be5f654a4456d82313609c403efcf507b92cba24",
+   "size": 203684
+  },
+  {
+   "path": "meshes/right_imu_link.STL",
+   "source": "robots/dexterous_hand_description/dex5_s/meshes/right_imu_link.STL",
+   "sha256": "0ea57c9b6621565b6f47b02215c693a25323ae00d3d312cdbb242822d0041fbc",
+   "size": 684
+  },
   {
    "path": "meshes/right_index-finger-silicone_roll1_link.STL",
    "source": "robots/dexterous_hand_description/dex5_s/meshes/right_index-finger-silicone_roll1_link.STL",
@@ -167,8 +443,8 @@
   {
    "path": "meshes/right_palm_link.STL",
    "source": "robots/dexterous_hand_description/dex5_s/meshes/right_palm_link.STL",
-   "sha256": "f8422672c6bd0aa2cde0aa74285f83ff646a6414a42abe6d9363f8a521e31fb5",
-   "size": 761584
+   "sha256": "414a7ce1cadf156a70ab31ffc0af9244ee7b720b4a875da6448c0d4a3fca9a56",
+   "size": 761384
   },
   {
    "path": "meshes/right_ring-finger-silicone_roll1_link.STL",
@@ -245,8 +521,8 @@
   {
    "path": "meshes/right_thumb_roll_link.STL",
    "source": "robots/dexterous_hand_description/dex5_s/meshes/right_thumb_roll_link.STL",
-   "sha256": "4ba3c4d0b991370ab077bd35b59989821b1e005d7c7350dad5d65940464f7e04",
-   "size": 228384
+   "sha256": "fc34d86178cfd6b98cb761aab0dbf0fae01f951af9bd43d3647a57d8166330b1",
+   "size": 271684
   },
   {
    "path": "meshes/right_thumb_yaw1_link.STL",
